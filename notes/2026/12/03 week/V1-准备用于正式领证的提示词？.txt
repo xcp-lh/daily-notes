@@ -1,0 +1,61 @@
+如果打算用 GPT-Image 生成用于正式领证的结婚证件照，核心原则是：“只做物理替换与修整，绝不重绘面部五官”，最大限度保留两人的原始面部特征与皮肤细节。
+以下是专门针对正式登记审核标准的防换脸、高还原度提示词，你可以直接复制使用（建议配合两人正面、光线均匀、无遮挡的高清原图一起上传）：
+正式领证结婚照高还原提示词（中英双语）
+
+中文提示词（推荐直接使用）
+
+请基于上传的两张人物照片，合成一张用于中国民政局正式婚姻登记的双人结婚证件照，严格遵循以下要求：
+1. 面部绝对还原（核心）：100% 严格保留两张原图中人物的真实五官轮廓、眼距、脸型、痣/斑点、眉形及皮肤自然纹理，禁止任何形式的美颜磨皮、瘦脸、大眼或面部重绘，确保与本人身份证照片高度一致。
+2. 构图与站位：两人并排正面半身像，男左女右（或按指定左右位置），肩膀自然微靠，头部端正、双眼平视镜头，露额头、露双耳，表情自然庄重，可带轻微淡笑（不露齿或微露齿），无夸张表情。
+3. 服装与造型：两人统一穿着纯白色有领衬衫（版型挺括、无花纹、无装饰），发型整洁干爽，无碎发遮挡眉毛、眼睛和耳朵，不佩戴任何首饰、发饰或有色眼镜。
+4. 背景与光影：纯正大红色无渐变背景（标准证件照红底，色值接近 #D9232E），影楼级正面柔和均匀布光，面部无明显阴影或高光过曝，发丝边缘清晰自然，无抠图白边。
+5. 画幅比例：标准 2 寸双人证件照横向比例（宽高比约 1.5:1，对应 53mm × 35mm）。
+
+英文提示词（GPT-Image 对英文细节约束理解更精准）
+
+Create an official Chinese marriage registration ID photo (double portrait) by combining the two individuals from the uploaded reference photos, strictly adhering to the following constraints:
+1. Strict Identity Preservation: Preserve 100% of both individuals' exact facial features, bone structure, eye spacing, skin texture, moles, and natural proportions from the reference photos. Do NOT beautify, smooth skin, slim faces, or alter any facial details. Must look completely identical to their real-life ID photos.
+2. Pose & Composition: Side-by-side front-facing bust shot (man on the left, woman on the right). Shoulders slightly overlapping, heads straight, looking directly into the camera. Foreheads and both ears fully visible. Natural, composed expressions with a subtle, gentle closed-lip smile.
+3. Attire & Grooming: Both wearing crisp, plain white collared button-up shirts with no patterns or logos. Neat hair with no stray strands covering eyebrows, eyes, or ears. No jewelry, hair accessories, or tinted glasses.
+4. Background & Lighting: Solid, flat, vibrant crimson red background (#D9232E) with no gradients or textures. Even, soft studio front lighting with no harsh shadows. Sharp, clean hair edges with zero cutout artifacts.
+5. Aspect Ratio: Standard horizontal 2-inch couple ID photo aspect ratio (3:2 / 53mm x 35mm).
+
+提升审核通过率的 3 个实操细节
+
+• 底图质量决定上限：不要用侧脸、俯拍、美颜相机拍的自拍作为底图。最好用手机后置摄像头，在白天靠窗处对着正脸拍两张光线均匀的原图。
+• 注意左右站位：传统结婚照习惯“男左女右”（以照片观看者的视角为准，即照片左侧为男方，右侧为女方），提示词中已默认按此设置，如需对调可修改括号内文字。
+• 领证前留好备选：部分城市民政局现场提供免费或低价快拍，建议把这张生成图提前去照相馆冲印出来带着，同时现场做好重新拍照的心理准备，避免因为窗口核验严格而耽误领证。
+如果你准备把两张单人照合成，还是已经有一张两人合照只需换红底和白衬衫，可以告诉我，我帮你把提示词调整得更精准。
+
+
+2026年12月16日11:36:35 
+
+针对两张单人照合成，最大的难点在于两人的头身比例协调、光影统一以及肩部自然交叠。如果直接用通用提示词，AI 容易把其中一人的头P得过大或过小，或者两人看起来像硬拼在一起的“纸片人”。
+下面这套提示词专门增加了头身比例对齐、光影统一和自然肩部透视的约束，你可以直接上传两张单人正面照并复制使用：
+两张单人照合成结婚证件照提示词（防比例失调版）
+
+中文提示词
+
+请将上传的两张单人照片合成为一张用于中国民政局正式婚姻登记的双人结婚证件照，严格遵循以下要求：
+1. 人物位置与比例对齐（关键）：将第一张照片中的人物置于画面左侧，第二张照片中的人物置于画面右侧（传统男左女右）。自动校准两人的头身比例与头部大小，确保两人头部处于同一水平高度、距离镜头景深一致，杜绝一大一小或比例失调。
+2. 面部 100% 原始还原：严格保留两张原图中各自真实的五官轮廓、眼距、脸型、痣、眉形及皮肤自然纹理，禁止任何形式的美颜磨皮、瘦脸、大眼或面部重绘，确保与本人身份证照片完全一致。
+3. 自然双人交互与姿态：两人并排正面端坐，肩膀自然微向中间靠拢并轻微前后交叠，消除拼接感；两人均头部端正、双眼平视镜头，露额头、露双耳，表情自然庄重，带轻微淡笑（不露齿）。
+4. 统一服装与造型：为两人统一换上纯白色有领衬衫（版型挺括、无花纹、无装饰），发型整洁干爽，无碎发遮挡眉毛、眼睛和耳朵，不佩戴任何首饰、发饰或有色眼镜。
+5. 统一光影与红底背景：消除两张原图原本不同的环境光差异，统一使用影楼级正面柔和均匀布光，面部无阴影或过曝；背景为纯正大红色无渐变底色（色值接近 #D9232E），发丝边缘清晰自然，无抠图白边。
+6. 画幅规格：标准 2 寸双人证件照横向比例（宽高比 3:2，对应 53mm × 35mm）。
+
+英文提示词（推荐优先使用，多图融合与比例控制更稳）
+
+Seamlessly combine the two individuals from the two uploaded single-person reference photos into one official Chinese marriage registration ID photo (double portrait), strictly following these rules:
+1. Positioning & Scale Calibration: Place the person from the first photo on the left and the person from the second photo on the right. Calibrate their head-to-body proportions and head sizes so both are at the exact same eye level and camera distance, avoiding any scale mismatch.
+2. 100% Facial Identity Preservation: Strictly preserve each person's exact facial features, bone structure, eye spacing, skin texture, moles, and natural proportions from their respective reference photos. No beautification, skin smoothing, face slimming, or facial alteration. Must match their real-life ID photos identically.
+3. Natural Couple Pose: Side-by-side front-facing bust shot. Their shoulders should gently lean inward and slightly overlap naturally to look like they were photographed together in one frame. Heads straight, looking directly at the camera, foreheads and both ears fully visible, with calm, gentle closed-lip smiles.
+4. Uniform Attire & Grooming: Dress both in crisp, plain white collared button-up shirts with no patterns or logos. Keep hair neat with no stray strands covering eyebrows, eyes, or ears. Remove all jewelry, accessories, or tinted glasses.
+5. Unified Lighting & Red Background: Harmonize the lighting across both subjects using soft, even studio front lighting with no harsh shadows. Solid, flat vibrant crimson red background (#D9232E) with no gradients. Clean, sharp hair edges with zero cutout artifacts.
+6. Aspect Ratio: Standard horizontal 2-inch couple ID photo ratio (3:2 / 53mm x 35mm).
+
+上传图片时的 2 个小技巧
+
+• 注意上传顺序：提示词里默认第一张图放左边，第二张图放右边（国内领证通常为“男左女右”，即从照片上看男方在左、女方在右）。上传时先选男方照片，再选女方照片即可直接对应。
+• 原图尽量对齐：两张单人照最好都是正脸平视镜头（不要一张仰拍、一张俯拍），这样合成后的视线高度和透视关系会非常真实，几乎看不出合成痕迹。
+生成后如果发现两人身高差/头部高度不协调，或者某一方五官有轻微变化，可以把具体情况告诉我，我给你对应的微调修正指令。

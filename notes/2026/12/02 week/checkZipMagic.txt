@@ -1,0 +1,64 @@
+<template>
+  <el-form-item label="工作内容附件" prop="filePath">
+    <el-upload
+      class="upload-demo"
+      :headers="tokenHeader"
+      :action="uploadUrl"
+      multiple
+      name="files"
+      :limit="3"
+      :on-exceed="handleExceed"
+      :before-upload="beforeUpload"
+    >
+      <div class="upload-btn-group">
+        <el-button size="small" type="primary">上传附件</el-button>
+      </div>
+    </el-upload>
+  </el-form-item>
+</template>
+
+<script>
+export default {
+  methods: {
+    async beforeUpload(file) {
+      const allowExt = ['docx', 'pptx', 'xlsx']
+      const fileName = file.name.toLowerCase()
+      const ext = fileName.slice(fileName.lastIndexOf('.') + 1)
+
+      // 后缀校验
+      if (!allowExt.includes(ext)) {
+        this.$message.error('仅允许上传 .docx .pptx .xlsx')
+        return false
+      }
+
+      // 校验 zip 魔数
+      const isZipMagic = await this.checkZipMagic(file)
+      if (!isZipMagic) {
+        this.$message.error(`【${file.name}】不是有效的新版Office文件，禁止上传`)
+        return false
+      }
+
+      return true
+    },
+
+    checkZipMagic(file) {
+      return new Promise((resolve) => {
+        const reader = new FileReader()
+        reader.onload = (e) => {
+          const u8 = new Uint8Array(e.target.result)
+          // PK 03 04
+          const ok = u8[0] === 0x50 && u8[1] === 0x4B && u8[2] === 0x03 && u8[3] === 0x04
+          resolve(ok)
+        }
+        reader.onerror = () => resolve(false)
+        // 只读取前4字节
+        reader.readAsArrayBuffer(file.slice(0, 4))
+      })
+    },
+
+    handleExceed() {
+      this.$message.warning('最多上传3个文件')
+    }
+  }
+}
+</script>
