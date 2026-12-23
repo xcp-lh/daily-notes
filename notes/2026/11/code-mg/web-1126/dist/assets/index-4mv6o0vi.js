@@ -1,0 +1,1 @@
+import{a as n,d as t}from"./index-CP9G4YF4.js";const e="/api/check/";function a(o={}){return t({url:e+"login",data:o,method:"post"})}function s(){const o=n();return t({url:e+"logout",method:"POST",data:{refreshToken:o.getToken("refresh")}})}export{s as a,a as l};

@@ -1,0 +1,83 @@
+[HttpPost]
+[RequestSizeLimit(419430400)]
+[RequestFormLimits(MultipartBodyLengthLimit = 419430400)]
+[AllowAnonymous]
+public async Task<Response<IList<UploadFile>>> Upload(IFormFileCollection files)
+{
+    var result = new Response<IList<UploadFile>>();
+    try
+    {
+        if (files == null || files.Count == 0)
+        {
+            result.Code = 400;
+            result.Message = "未检测到上传的文件";
+            return result;
+        }
+
+        // 定义禁止上传的后缀名黑名单（不区分大小写）
+        var forbiddenExtensions = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx"
+        };
+
+        foreach (var file in files)
+        {
+            // 1. 校验文件后缀名
+            var ext = Path.GetExtension(file.FileName);
+            if (!string.IsNullOrEmpty(ext) && forbiddenExtensions.Contains(ext))
+            {
+                result.Code = 400;
+                result.Message = $"不允许上传 {ext} 格式的文件（禁止上传 Word、Excel、PPT）";
+                return result;
+            }
+
+            // 2. 校验文件头魔数（防止用户把 .doc 改名为 .pdf 或 .txt 绕过后缀检查）
+            if (IsForbiddenOfficeFileHeader(file))
+            {
+                result.Code = 400;
+                result.Message = $"文件 [{file.FileName}] 内容疑似为禁止上传的 Office 文档格式";
+                return result;
+            }
+        }
+
+        // 校验全部通过后，再执行原有的保存逻辑
+        result.Result = await _app.Add(files);
+    }
+    catch (Exception ex)
+    {
+        result.Code = 500;
+        result.Message = ex.Message;
+    }
+
+    return result;
+}
+
+/// <summary>
+/// 检查文件流头部特征，拦截伪装后缀名的旧版 Office 文件 (doc/xls/ppt)
+/// </summary>
+private bool IsForbiddenOfficeFileHeader(IFormFile file)
+{
+    if (file.Length < 4) return false;
+
+    using (var stream = file.OpenReadStream())
+    {
+        byte[] header = new byte[4];
+        int bytesRead = stream.Read(header, 0, 4);
+        
+        // 重置流位置，避免影响后续 _app.Add(files) 读取文件流
+        if (stream.CanSeek)
+        {
+            stream.Position = 0;
+        }
+
+        if (bytesRead == 4)
+        {
+            // 旧版 Office (doc, xls, ppt) 均采用 OLE2 复合文档格式，文件头固定为 D0 CF 11 E0
+            if (header[0] == 0xD0 && header[1] == 0xCF && header[2] == 0x11 && header[3] == 0xE0)
+            {
+                return true;
+            }
+        }
+    }
+    return false;
+}

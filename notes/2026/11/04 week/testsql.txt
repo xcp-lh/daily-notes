@@ -1,0 +1,39 @@
+因为你的表中只有 1 万条数据，数据量较小，最准确、不易出错的方案是结合 MySQL 的 JSON 函数进行精准匹配。
+
+方案一：使用 JSON_TABLE 精准匹配（推荐，MySQL 8.0+）
+
+JSON_TABLE 可以把 JSON 数组拆解成虚拟表的一行行数据，从而精准判断每一个 fileName 的后缀，完全避免把 .xlsx 误判为 .xls。
+sql
+SELECT DISTINCT t.*
+FROM taskdetails t
+JOIN JSON_TABLE(
+    t.FilePath,
+    '$[*]' COLUMNS (
+        fileName VARCHAR(255) PATH '$.fileName'
+    )
+) jt ON jt.fileName LIKE '%.xls'
+WHERE JSON_VALID(t.FilePath) = 1;
+Use code with caution.
+• 精度最高：LIKE '%.xls' 严格要求以 .xls 结尾，不会匹配到 .xlsx。
+• 自动过滤脏数据：JSON_VALID(t.FilePath) = 1 会自动跳过空值（NULL、空字符串 ''）或非法格式，而空数组 [] 拆解后无数据也会被自动排除。
+• 去重保护：使用 DISTINCT 确保一条记录中如果包含多个 .xls 文件，主表记录不会被重复查出。
+
+方案二：使用 REGEXP 正则匹配（兼容 MySQL 5.7 及更早版本）
+
+如果你的 MySQL 版本低于 8.0（不支持 JSON_TABLE），可以使用正则表达式来匹配 JSON 键值对的结束边界。
+sql
+SELECT *
+FROM taskdetails
+WHERE FilePath REGEXP '"fileName"[[:space:]]*:[[:space:]]*"[^"]+\\.xls"';
+Use code with caution.
+• 边界限定：正则末尾匹配的是 \\.xls"（带双引号），因此 .xlsx" 不会被匹配到。
+• 排除特殊字符：[^"]+ 确保匹配在当前 fileName 的双引号内结束，不会跨字段误匹配。
+
+方案对比与性能建议
+
+• 性能表现：在 1 万条数据的规模下，这两种写法通常都在 0.05 ~ 0.2 秒 内完成，无需担心性能瓶颈。
+• 大小写敏感问题：如果文件名可能出现大写的 .XLS，方案一在默认不区分大小写的字符集（如 utf8mb4_general_ci）下会自动兼容；如果使用方案二（MySQL 8.0+ 默认的 REGEXP 区分大小写），可以将结尾改为 \\.[xX][lL][sS]"。
+如果你想进一步优化这条查询，可以告诉我：
+• 你当前使用的 MySQL 具体版本号（如 5.7 或 8.0）
+• 你是需要查出整行记录，还是只需要单独提取出那个 .xls 的文件名和路径
+我可以根据你的具体需求帮你调整最终的 SQL 语句。

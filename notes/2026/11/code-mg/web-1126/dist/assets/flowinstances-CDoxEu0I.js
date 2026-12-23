@@ -1,0 +1,1 @@
+import{d as r}from"./index-CP9G4YF4.js";const e="/api/flowinstances";function o(t){return r({url:e+"/Get",method:"get",params:t})}function n(t){return r({url:e+"/recall",method:"post",data:t})}function s(t){return r({url:e+"/start",method:"post",data:t})}function u(t){return r({url:e+"/urge",method:"post",data:t})}export{o as g,n as r,s,u};

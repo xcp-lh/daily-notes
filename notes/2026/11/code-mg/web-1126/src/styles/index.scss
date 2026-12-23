@@ -1,0 +1,13 @@
+@use '/@/styles/app';
+@use '/@/styles/element';
+@use '/@/styles/var';
+@use '/@/styles/dark';
+@use '/@/styles/markdown';
+
+
+
+.v-form-container {  // 2025年8月21日18:15:49  添加为了解决动态表单样式问题 ，可是好像没用
+  .el-form-item {
+    margin-bottom: 20px !important;
+  }
+}

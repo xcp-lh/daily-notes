@@ -1,0 +1,2 @@
+# 内网PLM本地测试库连接："OpenAuthDBContext": "server=127.0.0.1;user id=root;database=sqlsugar5xtest;password=1qaz2WSX;SslMode=None;Pooling=true;;AllowPublicKeyRetrieval=True",
+# OA测试库连接 : OpenAuthDBContextOA": "server=192.168.2.14;user id=root;database=openauthdbtest;password=oa@123..;SslMode=None;Pooling=true;", //my sql

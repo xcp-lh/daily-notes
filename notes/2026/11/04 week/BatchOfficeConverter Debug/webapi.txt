@@ -1,0 +1,28 @@
+[ApiController]
+[Route("api/[controller]")]
+public class FileConvertController : ControllerBase
+{
+    private readonly BatchOfficeConverter _converter;
+
+    public FileConvertController(BatchOfficeConverter converter)
+    {
+        _converter = converter;
+    }
+
+    // 1. 传入 900 条数据的 JSON，立刻返回 taskId（耗时 < 10ms，绝不超时）
+    [HttpPost("batch-start")]
+    public IActionResult StartBatchConvert([FromBody] string jsonFiles)
+    {
+        string taskId = _converter.StartBackgroundBatch(jsonFiles);
+        return Ok(new { taskId, message = "批量转换任务已在后台启动" });
+    }
+
+    // 2. 前端或定时任务轮询此接口，查看当前转换了多少条（如 450/900），完成后拿到完整新路径 JSON
+    [HttpGet("batch-status/{taskId}")]
+    public IActionResult GetBatchStatus(string taskId)
+    {
+        var status = _converter.GetTaskStatus(taskId);
+        if (status == null) return NotFound("任务不存在");
+        return Ok(status);
+    }
+}

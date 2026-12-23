@@ -1,0 +1,1656 @@
+{
+    "result": [
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M120650T(6)",
+            "opno": "00b5ae11-cd6c-4ec2-88b0-b5bfe93c98c9",
+            "product_type": "HVC",
+            "current_level": "120mΩ",
+            "voltage_level": "6500V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC010080Z(1)",
+            "opno": "00e44424-36b8-431b-8681-d33bbe01333b",
+            "product_type": "HDR",
+            "current_level": "10mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D002065T(2)",
+            "opno": "05243d58-395a-404e-a57c-dd3a0c2953bf",
+            "product_type": "SIF",
+            "current_level": "2A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC035120Z(4)",
+            "opno": "066bcff6-677b-4468-bcf6-cecc32103de9",
+            "product_type": "HDR",
+            "current_level": "35mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJHM040450T(5)",
+            "opno": "0df08163-86a8-4200-bdca-ffa2ff268f36",
+            "product_type": "HVC",
+            "current_level": "40mΩ",
+            "voltage_level": "4500V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "overDue",
+            "optype": "MOS",
+            "opname": "GJM008120NZ(0)",
+            "opno": "0e6d7fe2-df31-4aa7-a33f-d24a4bbc069a",
+            "product_type": "HDR",
+            "current_level": "8mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 0
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM500080Z(15)",
+            "opno": "0f02a0ce-74e4-477f-b181-740a44ce1c8e",
+            "product_type": "HDR",
+            "current_level": "300mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 15
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM300065Z(14)",
+            "opno": "0f02a0ce-74e4-477f-b181-740a44ce1c8e",
+            "product_type": "HDR",
+            "current_level": "300mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 14
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D030120T(2)",
+            "opno": "0f8e9bcb-88ac-445d-b9e0-40c02d13ac35",
+            "product_type": "SIF",
+            "current_level": "30A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D040065T(3)",
+            "opno": "11fe329d-fead-49b8-b37b-b712e9b7696d",
+            "product_type": "SIF",
+            "current_level": "40A",
+            "voltage_level": "650V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC120120Z(2)",
+            "opno": "14d2b52c-20f2-44f1-a012-f016cbc9ae9f",
+            "product_type": "HDR",
+            "current_level": "120mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D020120T(3)",
+            "opno": "15dc2296-3708-4d3e-b308-08e8950e8885",
+            "product_type": "SIF",
+            "current_level": "20A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M020330T(4)",
+            "opno": "15f8302a-2365-4c41-a228-b3f8e08756b7",
+            "product_type": "HVC",
+            "current_level": "20mΩ",
+            "voltage_level": "3300V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM020120Z(9)",
+            "opno": "1c0d4825-4cb3-42a8-8b7d-024aed49b5e0",
+            "product_type": "HDR",
+            "current_level": "20mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 9
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC160120Z(1)",
+            "opno": "1ee8bc65-c5d7-406a-b7e2-42bc54e94da5",
+            "product_type": "HDR",
+            "current_level": "160mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D040120T(13)",
+            "opno": "241beba4-66ba-4aaa-b993-0ba7a20f8e3d",
+            "product_type": "SIF",
+            "current_level": "40A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 13
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D100065T(2)",
+            "opno": "280d4f2e-f467-46b1-95b6-50f8ca74a7d9",
+            "product_type": "SIF",
+            "current_level": "100A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC025075Z(5)",
+            "opno": "283aac05-9cd1-449f-8e22-90cd8078f3e4",
+            "product_type": "HDR",
+            "current_level": "25mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM011120Z(10)",
+            "opno": "29eb0da2-6570-4b7a-94f4-d758c649eb3a",
+            "product_type": "HDR",
+            "current_level": "13mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC045075Z(4)",
+            "opno": "29f17ded-2fe4-4f53-87b8-ee9bebe639c2",
+            "product_type": "HDR",
+            "current_level": "45mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC015120Z(3)",
+            "opno": "2c3e8d6b-f66a-4492-a97e-b3a2792ddc78",
+            "product_type": "HDR",
+            "current_level": "15mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM085075Z(5)",
+            "opno": "2ee55caf-cb68-44e3-9453-c2346e360cf6",
+            "product_type": "HDR",
+            "current_level": "85mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJBM007075Z(6)",
+            "opno": "31c0e586-2b71-47dc-bc11-a528657ccb0a",
+            "product_type": "HDR",
+            "current_level": "7mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC080075Z(6)",
+            "opno": "32009e91-4eaf-415a-b3a4-20db1cc6fb0a",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D080065T(6)",
+            "opno": "33656fd8-a4e2-4091-94c5-944d6fe52e0a",
+            "product_type": "SIF",
+            "current_level": "80A",
+            "voltage_level": "650V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC018075Z(5)",
+            "opno": "35e87a4a-2af4-473f-b12f-ba2c075daf14",
+            "product_type": "HDR",
+            "current_level": "18mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M040065T(12)",
+            "opno": "3c365f06-ed8a-4e67-88ca-d1c8068c4ffe",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "650V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M040065T(2)",
+            "opno": "3c365f06-ed8a-4e67-88ca-d1c8068c4ffe",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M070140T(10)",
+            "opno": "3d0e1b12-2d95-4ae3-aa73-1a7a150c9245",
+            "product_type": "HDR",
+            "current_level": "70mΩ",
+            "voltage_level": "1400V",
+            "taskCountForUser": 10
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R6D050065S(4)",
+            "opno": "3e193fec-d279-438f-bf7c-5220029f07f7",
+            "product_type": "HDR",
+            "current_level": "50A",
+            "voltage_level": null,
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM030120Z(7)",
+            "opno": "3f58e838-777a-42a3-ba9f-01bbf4c0e6f6",
+            "product_type": "HDR",
+            "current_level": "30mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 7
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M016120T(12)",
+            "opno": "424215b5-a547-440f-ac2d-4272b7a99943",
+            "product_type": "HDR",
+            "current_level": "16mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M016120TR1(8)",
+            "opno": "424215b5-a547-440f-ac2d-4272b7a99943",
+            "product_type": "HDR",
+            "current_level": "16mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 8
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "极光 MOS2(61)",
+            "opno": "42a40301-3d38-4a6f-868d-8900dc010f15",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "1400V",
+            "taskCountForUser": 61
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC080120Z(4)",
+            "opno": "46a04ace-652c-48ef-a754-6bb4991583aa",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC025120Z(8)",
+            "opno": "46cba74e-758d-4fe3-8155-af98765f607d",
+            "product_type": "HDR",
+            "current_level": "25mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 8
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M060120T(22)",
+            "opno": "47b46fd0-2694-4412-b9ad-dae99f0a8bc3",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 22
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "YF-R3M060120T-光刻验版实验(1)",
+            "opno": "47b46fd0-2694-4412-b9ad-dae99f0a8bc3",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060120T(149)",
+            "opno": "47b46fd0-2694-4412-b9ad-dae99f0a8bc3",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 149
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060120TR1(6)",
+            "opno": "47b46fd0-2694-4412-b9ad-dae99f0a8bc3",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM010075Z(33)",
+            "opno": "47b47d39-e914-4191-ad75-f4943f163a7e",
+            "product_type": "HDR",
+            "current_level": "10mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 33
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM010085Z(1)",
+            "opno": "47ff9dae-9d73-4e23-832c-a7319b4b909b",
+            "product_type": "HDR",
+            "current_level": "10mΩ",
+            "voltage_level": "850V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M060450T(15)",
+            "opno": "4ae1ba9f-2542-4393-aff3-b5a41a86a276",
+            "product_type": "HVC",
+            "current_level": "60mΩ",
+            "voltage_level": "4500V",
+            "taskCountForUser": 15
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M060450(7)",
+            "opno": "4b96135a-6c40-46d0-89f0-e3e64b905cec",
+            "product_type": "HVC",
+            "current_level": "60mΩ",
+            "voltage_level": "4500V",
+            "taskCountForUser": 7
+        },
+        {
+            "description": "overDue",
+            "optype": "MOS",
+            "opname": "GJM027095NZ(0)",
+            "opno": "4c0c9082-0d5e-405d-b86c-f90615907fa6",
+            "product_type": "HDR",
+            "current_level": "27mΩ",
+            "voltage_level": "950V",
+            "taskCountForUser": 0
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D005140(2)",
+            "opno": "4eedb2ff-fcd6-49fa-9e11-e905ee6c6b7d",
+            "product_type": "HDR",
+            "current_level": "5A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC180075Z(8)",
+            "opno": "5368b177-afe8-4b18-9b93-c614fad1feec",
+            "product_type": "HDR",
+            "current_level": "180mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 8
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC018080Z(3)",
+            "opno": "55b2add4-61f7-4b40-8815-7a6527ac0f08",
+            "product_type": "HDR",
+            "current_level": "18mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D025120T(2)",
+            "opno": "56e3023e-15a9-4de9-8f4a-971c8ee2dbd9",
+            "product_type": "SIF",
+            "current_level": "25A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M080120T(21)",
+            "opno": "57035040-aa29-4586-a9a3-35cb14d76782",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 21
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M010330T(3)",
+            "opno": "5ae0895d-0a91-4d4f-80fd-dffc57ea8e23",
+            "product_type": "HVC",
+            "current_level": "10mΩ",
+            "voltage_level": "3300V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC011075Z(2)",
+            "opno": "5b731fa4-3f9b-4239-a501-1daf26efb631",
+            "product_type": "HDR",
+            "current_level": "11mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "极光 MOSFET(58)",
+            "opno": "5ba8db7f-269f-4890-8848-30aec2e0e1fd",
+            "product_type": "HDR",
+            "current_level": "35mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "极光 MOS2(61)",
+            "opno": "5ba8db7f-269f-4890-8848-30aec2e0e1fd",
+            "product_type": "HDR",
+            "current_level": "35mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 61
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "H-极光MOSFET(3)",
+            "opno": "5ba8db7f-269f-4890-8848-30aec2e0e1fd",
+            "product_type": "HDR",
+            "current_level": "35mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM035120Z(30)",
+            "opno": "5ba8db7f-269f-4890-8848-30aec2e0e1fd",
+            "product_type": "HDR",
+            "current_level": "35mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 30
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM120120Z(3)",
+            "opno": "5e24fbf1-28e7-4669-996e-07ebc62cc599",
+            "product_type": "HDR",
+            "current_level": "120mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM060120Z(3)",
+            "opno": "5e44ee35-5a26-4024-bc4a-6c5fabcada4d",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC060120Z(2)",
+            "opno": "5f6af4d4-4c4a-4d03-9f8f-246d3c2ae32e",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060065T(20)",
+            "opno": "60590792-b1fe-4f66-9381-3d2744727911",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 20
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060075T(3)",
+            "opno": "60590792-b1fe-4f66-9381-3d2744727911",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC014075Z(3)",
+            "opno": "6411dced-1181-4d82-aa10-847c8275e794",
+            "product_type": "HDR",
+            "current_level": "14mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM160120Z(3)",
+            "opno": "65abb286-0340-4e6b-aaba-d19c7f27a86b",
+            "product_type": "HDR",
+            "current_level": "160mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM011120Z(10)",
+            "opno": "66777c0a-e646-4ee6-a58a-a42f1d99d8cf",
+            "product_type": "HDR",
+            "current_level": "11mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 10
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM011075Z(2)",
+            "opno": "66777c0a-e646-4ee6-a58a-a42f1d99d8cf",
+            "product_type": "HDR",
+            "current_level": "11mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM055075Z(8)",
+            "opno": "69f91f35-00a4-4ee0-9a77-784cf71c6d77",
+            "product_type": "HDR",
+            "current_level": "55mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 8
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM045080Z(1)",
+            "opno": "6c037536-dde7-4a3d-af83-6ce85b4d38c5",
+            "product_type": "HDR",
+            "current_level": "45mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M1000170(13)",
+            "opno": "6c681f46-7e4e-46cd-b90d-ccdbbba8582c",
+            "product_type": "HDR",
+            "current_level": "1000mΩ",
+            "voltage_level": "1700V",
+            "taskCountForUser": 13
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJHM045330T(7)",
+            "opno": "6fb23672-ed50-4fa3-abfd-eef910cad1b3",
+            "product_type": "HVC",
+            "current_level": "45mΩ",
+            "voltage_level": "3300V",
+            "taskCountForUser": 7
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM300065Z(14)",
+            "opno": "7018955e-0da2-4cc5-8190-eb8432a5f4b6",
+            "product_type": "HDR",
+            "current_level": "300mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 14
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M030075T(3)",
+            "opno": "70af3277-a4cb-4055-a1f4-11d57161a223",
+            "product_type": "HDR",
+            "current_level": "27mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M030065T(3)",
+            "opno": "70af3277-a4cb-4055-a1f4-11d57161a223",
+            "product_type": "HDR",
+            "current_level": "27mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC013120Z(8)",
+            "opno": "772e538a-71fe-414c-bb5d-023cbba819fb",
+            "product_type": "HDR",
+            "current_level": "13mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 8
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJBM040120Z(10)",
+            "opno": "7d074f46-b37c-4897-b3ab-57804a21fb1c",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R6D006065S(6)",
+            "opno": "7d0c441c-fa34-4d5d-9864-ef7ab160a56c",
+            "product_type": "HDR",
+            "current_level": "6A",
+            "voltage_level": "650V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJHM024170Z(5)",
+            "opno": "808a5f0c-77a3-461b-95ee-eba0edb2ac81",
+            "product_type": "HVC",
+            "current_level": "24mΩ",
+            "voltage_level": "1700V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM022075Z(5)",
+            "opno": "80e5e713-8a03-4b36-a14d-3b7a5a541fa5",
+            "product_type": "HDR",
+            "current_level": "22mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC300075Z(5)",
+            "opno": "818505fa-5012-4015-aef5-87dff8956e5f",
+            "product_type": "HDR",
+            "current_level": "300mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D004065T(2)",
+            "opno": "81c4bff6-469e-4839-8962-892fc70beddd",
+            "product_type": "SIF",
+            "current_level": "4A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M080065T(38)",
+            "opno": "8216996e-c5cc-47f3-b59c-d05793c80d00",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 38
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "NSM200T(5)",
+            "opno": "8216996e-c5cc-47f3-b59c-d05793c80d00",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M080065T(5)",
+            "opno": "8216996e-c5cc-47f3-b59c-d05793c80d00",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D020065T(2)",
+            "opno": "840fa960-6499-4671-b3f6-744cf445f8de",
+            "product_type": "SIF",
+            "current_level": "20A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "overDue",
+            "optype": "二极管",
+            "opname": "R7D050065T(0)",
+            "opno": "84297314-f579-46f6-b096-75f8a209f7c9",
+            "product_type": "SIF",
+            "current_level": "50A",
+            "voltage_level": "650V",
+            "taskCountForUser": 0
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M100200T(20)",
+            "opno": "84fdaf64-dfe0-4747-ac44-b63cadd453a3",
+            "product_type": "HVC",
+            "current_level": "100mΩ",
+            "voltage_level": "2000V",
+            "taskCountForUser": 20
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM045075Z(3)",
+            "opno": "855c94c3-58f2-4441-8503-a66304b31cfb",
+            "product_type": "HDR",
+            "current_level": "45mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM025120Z(9)",
+            "opno": "85733a6d-eb0e-4a74-a2e8-c5441c39c510",
+            "product_type": "HDR",
+            "current_level": "25mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 9
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D025065T(1)",
+            "opno": "890a0057-d9f9-4871-bee2-98ff915124e6",
+            "product_type": "SIF",
+            "current_level": "25A",
+            "voltage_level": "650V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC120075Z(5)",
+            "opno": "8a14af18-ae93-4e11-947c-5fe39bf3a375",
+            "product_type": "HDR",
+            "current_level": "120mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R3M020450T(3)",
+            "opno": "8a4b3ea1-6e47-492d-9801-0585ed55594b",
+            "product_type": "HVC",
+            "current_level": "20mΩ",
+            "voltage_level": "4500V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "overDue",
+            "optype": "MOS",
+            "opname": "GJM006075NZ(0)",
+            "opno": "90815500-00fd-459f-b3af-c679a7f5a962",
+            "product_type": "HDR",
+            "current_level": "6mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 0
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D012065T(6)",
+            "opno": "9140434b-bc2b-4b06-8858-6bf12af6043f",
+            "product_type": "SIF",
+            "current_level": "12A",
+            "voltage_level": "650V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D010065T(2)",
+            "opno": "919815ad-10f9-4ccf-aa15-52a41de97aaf",
+            "product_type": "SIF",
+            "current_level": "10A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM080120Z(4)",
+            "opno": "929401db-0934-418c-8521-2c3418b247a0",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC045080Z(2)",
+            "opno": "92ba0c79-01ab-4d29-ac6a-1eeeaf9fa573",
+            "product_type": "HDR",
+            "current_level": "45mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M020140T(4)",
+            "opno": "930cdbaa-fa80-4bd3-b5f9-4a51cc156c66",
+            "product_type": "HDR",
+            "current_level": "20mΩ",
+            "voltage_level": "1400V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D030065T(1)",
+            "opno": "931e3fc6-e216-4de3-935f-7c3a5ccdcfb6",
+            "product_type": "SIF",
+            "current_level": "30A",
+            "voltage_level": "650V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC010075Z(2)",
+            "opno": "93cb9581-5c16-47fc-b0ab-b31de5fbe4cf",
+            "product_type": "HDR",
+            "current_level": "10mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJBM010120Z(9)",
+            "opno": "951d2adb-a45d-4c96-9b33-a3d416e1d39f",
+            "product_type": "HDR",
+            "current_level": "10mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 9
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJBM032075Z(7)",
+            "opno": "95c7a6f7-78ef-4cb0-bc44-7853ac3472ab",
+            "product_type": "HDR",
+            "current_level": "32mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 7
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M024250T(10)",
+            "opno": "963bd3e7-83c5-48dd-a95b-d1fd8ffd8b4b",
+            "product_type": "HVC",
+            "current_level": "24mΩ",
+            "voltage_level": "2500V",
+            "taskCountForUser": 10
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M240065T(20)",
+            "opno": "972632ac-aae9-415b-a264-827d4d6a37e7",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 20
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D001120TA(140)",
+            "opno": "985c310d-e3bb-46e6-bb9e-cd66e6ce35fc",
+            "product_type": "HDR",
+            "current_level": "1A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 140
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D010120T(2)",
+            "opno": "994a7771-262e-4df9-9782-c7ea24f750a2",
+            "product_type": "SIF",
+            "current_level": "10A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M050650T(2)",
+            "opno": "9a9f21bf-8633-4718-99bd-7af99ef3f5af",
+            "product_type": "HVC",
+            "current_level": "50mΩ",
+            "voltage_level": "850V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM015120Z(6)",
+            "opno": "9c3bc584-fcf3-40a1-9fea-012448284fb7",
+            "product_type": "HDR",
+            "current_level": "15mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R6D010065S(10)",
+            "opno": "a056fa6c-b700-409f-b625-42a0c781dc90",
+            "product_type": "HDR",
+            "current_level": "10A",
+            "voltage_level": null,
+            "taskCountForUser": 10
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM080075Z(2)",
+            "opno": "a0749908-8185-4da0-8584-6f126ef56eb6",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC020120Z(6)",
+            "opno": "a1e5f951-25df-46e8-8e4b-f6339ac10338",
+            "product_type": "HDR",
+            "current_level": "20mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D010140T(2)",
+            "opno": "a6a9741c-09cc-4f87-bf3c-64ab91066b40",
+            "product_type": "HDR",
+            "current_level": "10A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M040330T(17)",
+            "opno": "a8077c44-53b1-46b5-ab89-2c92e01ad63d",
+            "product_type": "HVC",
+            "current_level": "40mΩ",
+            "voltage_level": "3300V",
+            "taskCountForUser": 17
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC120080Z(3)",
+            "opno": "a8e6c6aa-fb0b-486e-822f-554a94020d6d",
+            "product_type": "HDR",
+            "current_level": "120mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D015065T(37)",
+            "opno": "a9d1e957-ec82-4235-866a-6971e407da10",
+            "product_type": "SIF",
+            "current_level": "15A",
+            "voltage_level": "650V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM018075Z(9)",
+            "opno": "ac42be51-992f-4f27-88aa-315586db829f",
+            "product_type": "HDR",
+            "current_level": "18mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 9
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D025120T(75)",
+            "opno": "acba0008-f6b3-4916-86b2-0dd6b48d48c0",
+            "product_type": "HDR",
+            "current_level": "25A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D015120T(226)",
+            "opno": "acba0008-f6b3-4916-86b2-0dd6b48d48c0",
+            "product_type": "HDR",
+            "current_level": "25A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 226
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D015140T(2)",
+            "opno": "ace11318-4022-46c0-bdfc-ab4efc61f0ee",
+            "product_type": "HDR",
+            "current_level": "15A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060065T(20)",
+            "opno": "af3e029a-8e09-4c1f-8e3d-6184efb8efcf",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 20
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060075T(3)",
+            "opno": "af3e029a-8e09-4c1f-8e3d-6184efb8efcf",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC085075Z(1)",
+            "opno": "b081b263-56bb-425f-ae5d-39a3159c4e2d",
+            "product_type": "HDR",
+            "current_level": "85mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC085080Z(1)",
+            "opno": "b10403cc-6bdd-4929-bd74-ddd9c5a16457",
+            "product_type": "HDR",
+            "current_level": "85mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D005120T(4)",
+            "opno": "b1573006-bc41-4bd8-8b82-09b260d5591b",
+            "product_type": "SIF",
+            "current_level": "5A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D050120T(6)",
+            "opno": "b3630c89-941c-4e42-adc3-c56b438bde0d",
+            "product_type": "SIF",
+            "current_level": "50A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 6
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R1M100200T(20)",
+            "opno": "b60ddcce-be39-4f93-8704-93144c65a561",
+            "product_type": "HDR",
+            "current_level": "50A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 20
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R2M008065T(9)",
+            "opno": "b60ddcce-be39-4f93-8704-93144c65a561",
+            "product_type": "HDR",
+            "current_level": "50A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 9
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D050140T(7)",
+            "opno": "b60ddcce-be39-4f93-8704-93144c65a561",
+            "product_type": "HDR",
+            "current_level": "50A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M040170T(5)",
+            "opno": "bebfc2d1-04b2-4a01-9681-632460f230a1",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "1700V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M016200T(13)",
+            "opno": "c144905e-9031-4594-a419-c5ecc64a348b",
+            "product_type": "HVC",
+            "current_level": "16mΩ",
+            "voltage_level": "2000V",
+            "taskCountForUser": 13
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM180065Z(17)",
+            "opno": "c2889853-f638-4ea6-97b1-687a792c6d4a",
+            "product_type": "HDR",
+            "current_level": "180mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 17
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D015120T(2)",
+            "opno": "c35525f2-fcea-451f-9916-871f572f9aab",
+            "product_type": "SIF",
+            "current_level": "15A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M008120T(9)",
+            "opno": "c3968a22-9f85-4118-9140-d50cbaf532a8",
+            "product_type": "HDR",
+            "current_level": "8mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 9
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM011120Z(10)",
+            "opno": "c57251ab-8534-4c7d-aa1a-c06c3f597c52",
+            "product_type": "HDR",
+            "current_level": "13mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM013120Z(22)",
+            "opno": "c57251ab-8534-4c7d-aa1a-c06c3f597c52",
+            "product_type": "HDR",
+            "current_level": "13mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 22
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M075200T(8)",
+            "opno": "c64282fe-320b-4672-9ec6-5c5a0068243a",
+            "product_type": "HVC",
+            "current_level": "75mΩ",
+            "voltage_level": "2000V",
+            "taskCountForUser": 8
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM100140Z(1)",
+            "opno": "c78ded1f-7063-47fe-8490-57a33843fefe",
+            "product_type": "HDR",
+            "current_level": "100mΩ",
+            "voltage_level": "1400V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R6D030065S(12)",
+            "opno": "ca9181f2-7639-4023-9620-d6f9898ac201",
+            "product_type": "HDR",
+            "current_level": "30A",
+            "voltage_level": "650V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M008065T(9)",
+            "opno": "caf52bd7-575e-47d3-b0ac-17231e89ee6c",
+            "product_type": "HDR",
+            "current_level": "8mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 9
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M013120TR1(13)",
+            "opno": "d365dfce-9fea-47e6-9cbe-8f1d7f3c43a7",
+            "product_type": "HDR",
+            "current_level": "13mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 13
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D035065T(2)",
+            "opno": "d4317a4d-2589-4897-8d26-401555c73b47",
+            "product_type": "SIF",
+            "current_level": "35A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D030140T(2)",
+            "opno": "d6b2c178-9b8b-4087-8af5-f0777258ab2c",
+            "product_type": "HDR",
+            "current_level": "30A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC055075Z(2)",
+            "opno": "d753aed5-50ba-4007-b134-cde643fa00f0",
+            "product_type": "HDR",
+            "current_level": "55mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM025075Z(71)",
+            "opno": "da7b2c03-3b57-4914-a1e6-47c4dc923392",
+            "product_type": "HDR",
+            "current_level": "25mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 71
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060065T(20)",
+            "opno": "e10cc11f-e6d8-40e1-8c2c-6c4c90b0e524",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 20
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M060075T(3)",
+            "opno": "e10cc11f-e6d8-40e1-8c2c-6c4c90b0e524",
+            "product_type": "HDR",
+            "current_level": "60mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M024200T(34)",
+            "opno": "e17fb7fe-bda6-4374-81d1-d59c85b61cae",
+            "product_type": "HVC",
+            "current_level": "24mΩ",
+            "voltage_level": "2000V",
+            "taskCountForUser": 34
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M050200T(2)",
+            "opno": "e18823aa-2a0c-44bf-b137-4821bb8a712a",
+            "product_type": "HVC",
+            "current_level": "50mΩ",
+            "voltage_level": "2000V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M050200TR1(16)",
+            "opno": "e18823aa-2a0c-44bf-b137-4821bb8a712a",
+            "product_type": "HVC",
+            "current_level": "50mΩ",
+            "voltage_level": "2000V",
+            "taskCountForUser": 16
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R5D040140T(15)",
+            "opno": "e2e1f2e1-8c28-4711-9566-dc74293f3253",
+            "product_type": "HDR",
+            "current_level": "40A",
+            "voltage_level": "1400V",
+            "taskCountForUser": 15
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC180080Z(2)",
+            "opno": "eab92f80-0dcf-49fd-83bb-e275e354113e",
+            "product_type": "HDR",
+            "current_level": "180mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC500075Z(4)",
+            "opno": "ef3ba5d2-2e13-4383-bbbd-e4dbb70a41e5",
+            "product_type": "HDR",
+            "current_level": "500mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 4
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJMC300080Z(3)",
+            "opno": "f093e93e-90cd-45fe-a3a4-43fefb93de35",
+            "product_type": "HDR",
+            "current_level": "300mΩ",
+            "voltage_level": "800V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM140140Z(1)",
+            "opno": "f1781064-273e-4b9e-bd64-46dad45d3e7f",
+            "product_type": "HDR",
+            "current_level": "10mΩ",
+            "voltage_level": "1400V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D060120T(3)",
+            "opno": "f7985ffc-2086-4d70-93ac-ff373ac1b393",
+            "product_type": "SIF",
+            "current_level": "60A",
+            "voltage_level": "1200V",
+            "taskCountForUser": 3
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D008065T(2)",
+            "opno": "face3e24-20df-4bc2-893f-9d066afd9f97",
+            "product_type": "SIF",
+            "current_level": "8A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "二极管",
+            "opname": "R7D006065T(2)",
+            "opno": "fb953c29-04c3-4c09-975f-4b71e5bf7f14",
+            "product_type": "SIF",
+            "current_level": "6A",
+            "voltage_level": "650V",
+            "taskCountForUser": 2
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M100065T(1)",
+            "opno": "fc05d820-67d5-4da8-86ec-0cfd7af5fd20",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 1
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M080065T(38)",
+            "opno": "fc05d820-67d5-4da8-86ec-0cfd7af5fd20",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 38
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM014075Z(5)",
+            "opno": "fcd915ec-3c47-4051-a682-4a236789a101",
+            "product_type": "HDR",
+            "current_level": "14mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M040120(438)",
+            "opno": "fd76c3ca-e0ab-4409-8989-d7407a22b9df",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 438
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M040120T(78)",
+            "opno": "fd76c3ca-e0ab-4409-8989-d7407a22b9df",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10001
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R2M040120TR1(5)",
+            "opno": "fd76c3ca-e0ab-4409-8989-d7407a22b9df",
+            "product_type": "HDR",
+            "current_level": "40mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "RJM120075Z(5)",
+            "opno": "fdbb9654-47f9-4354-a97f-e9971cd25c1c",
+            "product_type": "HDR",
+            "current_level": "120mΩ",
+            "voltage_level": "750V",
+            "taskCountForUser": 5
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "R1M080120(211)",
+            "opno": "0d18c913-7296-4b9b-ac9c-8c29d7f93f8f",
+            "product_type": "HDR",
+            "current_level": "80mΩ",
+            "voltage_level": "1200V",
+            "taskCountForUser": 10000
+        },
+        {
+            "description": "overDue",
+            "optype": "二极管",
+            "opname": "测试(0)",
+            "opno": "5d81791b-b31b-4dbb-9b75-9fc8d24d2da3",
+            "product_type": "模块",
+            "current_level": "1A",
+            "voltage_level": "750V",
+            "taskCountForUser": 9999
+        },
+        {
+            "description": "",
+            "optype": "MOS",
+            "opname": "IT-TEST05065(2)",
+            "opno": "cd76e34d-ff19-4e56-8326-77984963bf15",
+            "product_type": "HDR",
+            "current_level": "10mΩ",
+            "voltage_level": "650V",
+            "taskCountForUser": 9999
+        }
+    ],
+    "message": "操作成功",
+    "code": 200
+}

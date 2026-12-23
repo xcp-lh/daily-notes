@@ -1,0 +1,1 @@
+import{f as e,g as o,u as a}from"./index-CP9G4YF4.js";const n=e({onChanged(s){const t=a();l(s),t.setLayout("isDark",s),t.onSetLayoutColor()}}),u=o(n);function l(s){const t=document.getElementsByTagName("html")[0];s?t.setAttribute("class","dark"):t.setAttribute("class","")}export{u as t};

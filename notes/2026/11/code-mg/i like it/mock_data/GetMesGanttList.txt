@@ -1,0 +1,16 @@
+{
+    "columnFields": [],
+    "code": 200,
+    "msg": "加载成功",
+    "count": 0,
+    "data": {
+        "zeroCount": 28,
+        "oneCount": 0,
+        "twoCount": 0,
+        "threeCount": 0,
+        "fourCount": 16,
+        "fiveCount": 2,
+        "sixCount": 18,
+        "sevenCount": 0
+    }
+}

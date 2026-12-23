@@ -1,0 +1,1 @@
+import{d as e}from"./index-CP9G4YF4.js";const t="/api/forms",o="/api/TaskMains";function s(r){return e({url:t+"/GetLoadByFormId",method:"get",params:r})}function d(r){return e({url:o+"/GetOrgUserById",method:"get",params:r})}export{s as a,d as g};
